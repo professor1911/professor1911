@@ -27,7 +27,7 @@
 class Vaibhav:
     role      = "Management Trainee, Operations & ESG @ Mati Carbon"
     location  = "Seoni, Madhya Pradesh 🇮🇳"
-    education = "M.Tech, IIT Kharagpur (CGPA 9.31) · GATE 2024 AIR 182"
+    education = "IIT Kharagpur"
     previous  = "Development Intern @ Housing.com (LLMs, RAG, FastAPI)"
     impact    = ["14,000+ farmers in carbon removal", "20-member field team",
                  "70% faster document processing", "30% fewer support queries"]
